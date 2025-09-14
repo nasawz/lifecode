@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(/.claude/scripts/superthread-get-notes.sh:*)",
+      "Bash(./.claude/scripts/superthread-get-notes.sh:*)",
+      "Bash(/.claude/scripts/superthread-create-note.sh:*)",
+      "Bash(./.claude/scripts/superthread-create-note.sh:*)",
+      "Bash(/.claude/scripts/superthread-get-note.sh:*)",
+      "Bash(./.claude/scripts/superthread-get-note.sh:*)",
+      "Bash(/.claude/scripts/superthread-delete-note.sh:*)",
+      "Bash(./.claude/scripts/superthread-delete-note.sh:*)",
+      "Bash(/.claude/scripts/superthread-get-board.sh:*)",
+      "Bash(./.claude/scripts/superthread-get-board.sh:*)",
+      "Bash(/.claude/scripts/superthread-get-card.sh:*)",
+      "Bash(./.claude/scripts/superthread-get-card.sh:*)",
+      "Bash(/.claude/scripts/superthread-create-card.sh:*)",
+      "Bash(./.claude/scripts/superthread-create-card.sh:*)",
+      "Bash(/.claude/scripts/superthread-update-card.sh:*)",
+      "Bash(./.claude/scripts/superthread-update-card.sh:*)",
+      "Bash(curl:*)",
+      "Bash(./.claude/scripts/superthread-delete-note.sh:*)",
+      "Bash(./.claude/scripts/superthread-update-card.sh:*)",
+      "Bash(./.claude/scripts/superthread-create-card.sh:*)",
+      "Bash(adb:*)"
+    ],
+    "deny": []
+  }
+}
